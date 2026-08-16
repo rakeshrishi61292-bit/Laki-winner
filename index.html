@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lucky Winner</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, #4f46e5, transparent 35%),
+        radial-gradient(circle at bottom right, #ec4899, transparent 35%),
+        #0f172a;
+      color: white;
+    }
+
+    /* Header */
+    header {
+      height: 70px;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      background: linear-gradient(90deg, #facc15, #fb7185);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .menu {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,0.12);
+      font-size: 23px;
+    }
+
+    /* Hero */
+    .hero {
+      margin: 25px 18px;
+      padding: 38px 22px;
+      text-align: center;
+      border-radius: 25px;
+
+      background:
+        linear-gradient(
+          135deg,
+          rgba(124,58,237,0.85),
+          rgba(236,72,153,0.75)
+        );
+
+      box-shadow:
+        0 20px 50px rgba(0,0,0,0.35),
+        inset 0 1px 0 rgba(255,255,255,0.25);
+    }
+
+    .crown {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+      text-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .hero p {
+      font-size: 16px;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+
+    /* Buttons */
+    .buttons {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 24px;
+    }
+
+    .btn {
+      border: none;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: linear-gradient(90deg, #facc15, #fb923c);
+      color: #111827;
+    }
+
+    .secondary {
+      background: rgba(255,255,255,0.15);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* Cards */
+    .container {
+      padding: 0 18px 30px;
+    }
+
+    .section-title {
+      margin: 25px 3px 14px;
+      font-size: 21px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .card {
+      padding: 20px 15px;
+      min-height: 145px;
+      border-radius: 20px;
+
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.13);
+      backdrop-filter: blur(12px);
+
+      box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+    }
+
+    .icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      margin-bottom: 7px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      color: #94a3b8;
+      font-size: 13px;
+    }
+
+    @media (min-width: 700px) {
+      .hero,
+      .container {
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">LUCKY WINNER</div>
+    <div class="menu">☰</div>
+  </header>
+
+  <section class="hero">
+
+    <div class="crown">👑</div>
+
+    <h1>Lucky Winner</h1>
+
+    <p>
+      Welcome to Lucky Winner<br>
+      Your modern digital experience starts here.
+    </p>
+
+    <div class="buttons">
+      <button class="btn primary" onclick="startApp()">
+        Get Started
+      </button>
+
+      <button class="btn secondary" onclick="showInfo()">
+        Explore
+      </button>
+    </div>
+
+  </section>
+
+  <main class="container">
+
+    <h2 class="section-title">Quick Access</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">🏠</div>
+        <h3>Home</h3>
+        <p>
+          Lucky Winner का मुख्य Home Section.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">👤</div>
+        <h3>Profile</h3>
+        <p>
+          User profile और account information.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Dashboard</h3>
+        <p>
+          आगे यहाँ dashboard features जोड़े जाएंगे।
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">⚙️</div>
+        <h3>Settings</h3>
+        <p>
+          App settings और preferences.
+        </p>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer>
+    © 2026 Lucky Winner · All Rights Reserved
+  </footer>
+
+  <script>
+    function startApp() {
+      alert("Welcome to Lucky Winner!");
+    }
+
+    function showInfo() {
+      alert("Lucky Winner Web App");
+    }
+  </script>
+
+</body>
+</html>
